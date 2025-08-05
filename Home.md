@@ -1,4 +1,4 @@
-![JAVA]("http://www.avajava.com/images/avajavalogo.jpg") 
+![](http://www.avajava.com/images/avajavalogo.jpg) 
 JAVA DECUMENTS!!!!!
 
 
